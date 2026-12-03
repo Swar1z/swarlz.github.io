@@ -1,3 +1,3 @@
-theme: jekyll-theme-minimal
+theme: gem 'jekyll-theme-low', '>= 1.3.4'
 title: Swarlz's Corner
 description: A lil website all about me!
